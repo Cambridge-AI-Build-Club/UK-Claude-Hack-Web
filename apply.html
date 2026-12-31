@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Apply, UK Universities’ CBC Joint Hackathon</title>
+  <meta name="description" content="Apply for the student hackathon at Old Billingsgate, London, on 20–21 March 2027.">
+
+  <!-- Keeps the draft out of search engines. Delete this line when you launch. -->
+  <meta name="robots" content="noindex">
+
+  <meta name="theme-color" content="#1b5cab">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/truculenta.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/commissioner.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <!--
+    data-when="soon", "open" or "closed" decides which words show. Change the setting in assets/js/config.js.
+  -->
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top" data-top>
+    <a class="top__name" href="index.html"><span class="tbc">UK Universities’ CBC Joint Hackathon</span></a>
+    <button class="top__menu" type="button" aria-expanded="false" aria-controls="menu" data-menu>Menu</button>
+    <nav class="top__nav" id="menu" aria-label="Main">
+      <a href="index.html#about">About</a>
+      <a href="index.html#tracks">Tracks</a>
+      <a href="index.html#schedule">Schedule</a>
+      <a href="index.html#judging">Judging</a>
+      <a href="index.html#faq">FAQ</a>
+      <a href="index.html#sponsors">Sponsors</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div class="banner">
+      <h1 data-when="soon">Register interest</h1>
+      <h1 data-when="open" hidden>Apply now</h1>
+      <h1 data-when="closed" hidden>Applications closed</h1>
+      <p data-when="soon">Applications open on <span class="tbc">18 January 2027</span> and close on <span class="tbc">7 February 2027</span></p>
+      <p data-when="open" hidden>Applications close on <span class="tbc">7 February 2027</span></p>
+      <p data-when="closed" hidden>We’re no longer taking applications. Questions? Contact <span class="tbc" data-fill="contactEmail">email address</span></p>
+    </div>
+
+    <div class="apply">
+      <div class="apply__side">
+        <div data-when="soon">
+          <h2>Hear when applications open</h2>
+          <div class="slot" data-fill="registerInterestForm" data-text="Register interest"><p>Sign-up form or link to come</p></div>
+        </div>
+        <div data-when="open" hidden>
+          <h2>Before you apply</h2>
+          <p>You need to be a registered university student aged 18+ <span class="tbc">age limit to be confirmed</span></p>
+          <p>Apply on your own or with a team of up to four.</p>
+        </div>
+        <div data-when="closed" hidden>
+          <h2>Got a place?</h2>
+          <p>Check the <a href="index.html#schedule">schedule</a> and <a href="index.html#faq">what to bring</a>.</p>
+        </div>
+        <p>Details in <span class="tbc">brackets</span> are still to be confirmed.</p>
+      </div>
+
+      <form class="form" method="post" data-form data-when="soon open" aria-labelledby="form-title">
+        <h2 id="form-title">Application questions</h2>
+        <p class="form__lock" data-lock>This form is locked and can’t send anything yet. You can read the questions now and answer them when applications open.</p>
+        <fieldset disabled>
+          <div>
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div>
+            <label for="email">University email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div>
+            <label for="course">Course and year</label>
+            <input id="course" name="course_and_year" type="text" required>
+          </div>
+          <div>
+            <label for="built">Something you’ve built</label>
+            <small id="built-help">It doesn’t have to be code. A design, a piece of research or an event all count.</small>
+            <textarea id="built" name="something_built" aria-describedby="built-help" required></textarea>
+          </div>
+          <div>
+            <label for="make">What you’d like to make</label>
+            <textarea id="make" name="would_like_to_make" required></textarea>
+          </div>
+          <div>
+            <label for="team">Teammates (optional)</label>
+            <small id="team-help">Names of up to three people. Leave this empty if you’re coming alone.</small>
+            <textarea id="team" name="teammates" aria-describedby="team-help"></textarea>
+          </div>
+          <div>
+            <label for="from">Where you’re travelling from</label>
+            <input id="from" name="travelling_from" type="text" required>
+          </div>
+          <div>
+            <label for="needs">Dietary and access needs (optional)</label>
+            <textarea id="needs" name="dietary_and_access_needs"></textarea>
+          </div>
+          <label class="check">
+            <input type="checkbox" name="share_with_sponsors" value="yes">
+            <span>You can share my details with the event’s sponsors (optional)</span>
+          </label>
+          <p>By applying you agree to the <span class="tbc" data-fill="codeOfConduct" data-text="code of conduct">code of conduct</span>. The <span class="tbc" data-fill="privacyNotice" data-text="privacy notice">privacy notice</span> explains how we use your details.</p>
+          <button class="button" type="submit">Send application</button>
+        </fieldset>
+      </form>
+    </div>
+  </main>
+
+  <footer class="river">
+    <p class="river__name"><span class="tbc">UK Universities’ CBC Joint Hackathon</span></p>
+    <ul>
+      <li>Contact: <span class="tbc" data-fill="contactEmail">email address</span></li>
+      <li>Accessibility: <span class="tbc" data-fill="accessibilityEmail">accessibility contact</span></li>
+      <li><span class="tbc" data-fill="socialLinks">Social links</span></li>
+    </ul>
+    <ul>
+      <li><span class="tbc" data-fill="codeOfConduct" data-text="Code of conduct">Code of conduct</span></li>
+      <li><span class="tbc" data-fill="privacyNotice" data-text="Privacy notice">Privacy notice</span></li>
+    </ul>
+  </footer>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>

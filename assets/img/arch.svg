@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 300" preserveAspectRatio="none">
+  <!-- One bay of the arcade. The opening is a hole, so the glass colour comes from the page.
+       The stonework runs past the edges so that neighbouring bays join cleanly. -->
+  <path fill="#7d4b74" fill-rule="evenodd" d="M-9-9h218v318H-9zM28 292V130a72 72 0 0 1 144 0v162z"/>
+  <path fill="#171338" opacity=".35" d="M4 130a96 96 0 0 1 192 0h-24a72 72 0 0 0-144 0z"/>
+  <path fill="#b27ea8" d="M8 130a92 92 0 0 1 184 0h-20a72 72 0 0 0-144 0z"/>
+  <g stroke="#191640" stroke-width="1.500" opacity=".35">
+    <path d="M31.500 107.800 12.500 101.600M41.700 87.700l-16.200-11.800M57.700 71.700 45.900 55.500M142.300 71.700l11.800-16.200M158.300 87.700l16.200-11.800M168.500 107.800l19-6.200"/>
+  </g>
+  <path fill="#dcb0d2" d="M88 60h24l7-40H81z"/>
+  <path fill="#b27ea8" d="M-9 130h37v179H-9zM172 130h37v179h-37z"/>
+  <g fill="#191640" opacity=".22"><path d="M-9 170h37v2H-9zM-9 206h37v2H-9zM-9 242h37v2H-9zM172 170h37v2h-37zM172 206h37v2h-37zM172 242h37v2h-37z"/><path d="M-9 268h37v41H-9zM172 268h37v41h-37z"/></g>
+  <path fill="#b27ea8" d="M-9 120h41v14H-9zM168 120h41v14h-41z"/>
+  <path fill="#dcb0d2" d="M-9 120h41v4H-9zM168 120h41v4h-41z"/>
+  <path fill="#191640" opacity=".35" d="M-9 134h37v4H-9zM172 134h37v4h-37zM-9 16h218v7H-9z"/>
+  <path fill="#b27ea8" d="M-9-9h218v25H-9z"/>
+  <path fill="#dcb0d2" d="M-9-9h218v13H-9z"/>
+  <path fill="#b27ea8" d="M-9 292h218v17H-9z"/>
+  <g fill="none" stroke="#120e2e" stroke-width="3">
+    <path d="M78 130a22 22 0 0 1 44 0M52 130a48 48 0 0 1 96 0"/>
+    <path d="M79.700 121.600 33.500 102.400M84.400 114.400 49.100 79.100M91.600 109.700 72.400 63.500M100 108V58M108.400 109.700l19.200-46.200M115.600 114.400l35.300-35.300M120.300 121.600l46.200-19.200"/>
+  </g>
+  <path fill="#120e2e" d="M28 127h144v7H28z"/>
+</svg>
